@@ -39,4 +39,34 @@ The Following tools are required:
 - Appache Web Server
 - Git
 - Code Editor
+## Setup Steps
+1. Clone or download the project repository.
+2. Open the project folder in a code editor.
+3. Configure PHP development Environment
+4. Set up MySQL Database.
+5. Configure Database Connection.
+6. Start the Web Server
+7. Open the application in a web browser.
+## Folder Structure
+The Project is organised into the following folders and files:
+Venus-E-Services/
+|
+|---Frontend/
+|   |--- index.html
+|   |--- css/
+|   |    |--- style.css
+|   |--- js/
+|   |    |--- script.js
+|   |
+|   |--- images/
+|   
+|---Backend/
+|   |--- php/
+|
+|---database/
+|
+|---tests/
+|
+|---README.md
+
 
