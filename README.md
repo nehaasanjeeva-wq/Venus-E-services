@@ -49,24 +49,37 @@ The Following tools are required:
 7. Open the application in a web browser.
 ## Folder Structure
 The Project is organised into the following folders and files:
-Venus-E-Services/
-|
-|---Frontend/
-|   |--- index.html
-|   |--- css/
-|   |    |--- style.css
-|   |--- js/
-|   |    |--- script.js
-|   |
-|   |--- images/
-|   
-|---Backend/
-|   |--- php/
-|
-|---database/
-|
-|---tests/
-|
-|---README.md
+-**Venus-E-Services/**
+-**Frontend/**
+  - index.html
+  -**css/**
+   - style.css
+  -**js/**
+   - script.js
+  - **images/**
+-**Backend/**
+   -**php/**
+-**database/**
+-**tests/**
+-README.md
+## Database Setup 
+The Venus E-Services Portal uses MySQL as its database management system.
+
+The database will store the following information:
+
+- Customer details
+- Staff details
+- Admin details
+- Service information
+- Appointment bookings
+- Booking status
+
+### Database Configuration
+
+1. Install and configure MySQL.
+2. Create a database for the portal.
+3. Create the required database tables.
+4. Configure the PHP database connection.
+5. Verify the database connectivity.
 
 
